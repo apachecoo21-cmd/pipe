@@ -1,0 +1,76 @@
+/* === Estilo masculino oscuro === */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #0d1117;
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card-dark {
+  width: 400px;
+  background: #161b22;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+h2 {
+  text-align: center;
+  color: #58a6ff;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 12px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #0d1117;
+  color: #fff;
+}
+
+input:focus {
+  outline: none;
+  border-color: #58a6ff;
+  box-shadow: 0 0 5px #58a6ff;
+}
+
+label {
+  font-weight: 500;
+  color: #c9d1d9;
+  text-align: left;
+  display: block;
+}
+
+.button-dark {
+  width: 100%;
+  background: linear-gradient(90deg, #238636, #2ea043);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.button-dark:hover {
+  background: #2ea043;
+}
+
+.field-error {
+  color: #f85149;
+  font-size: 0.9em;
+}
+
+.link-small {
+  display: block;
+  margin-top: 15px;
+  color: #58a6ff;
+  text-decoration: none;
+}
+
